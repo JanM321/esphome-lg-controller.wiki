@@ -1,9 +1,10 @@
 Welcome to the esphome-lg-controller wiki!
 
 # Supported AC Units
-If your indoor unit supports the LG PREMTB100 and/or LG PREMTA200 controller, it will very likely be compatible. Feel free to edit this wiki and add an entry to the list below.
+The ESPHome controller should be compatible with LG AC indoor units that support the LG PREMTB100 and/or LG PREMTA200 controller.
 
-This ESPHome controller has been used with the following units:
+List of *success stories* from users:
+
 * LG PC12SQ (Standard Plus), AP09RT units connected to a multi-split outdoor unit (heat pump, MU2R17 Multi F).
 * LG AS-W123MMM9 single wall mounted unit from 2013, heat pump, replaces PREMTB10U controller ([source](https://github.com/JanM321/esphome-lg-controller/issues/1#issuecomment-1631718974)).
 * LG Artcool Gallery and 4 Way Cassette connected to LG MU3R19 Multi F ([source](https://github.com/JanM321/esphome-lg-controller/issues/11)).
@@ -16,5 +17,6 @@ This ESPHome controller has been used with the following units:
 * LG S09EQ.NSJ indoor unit with LG S09EQ.UA3 outdoor unit ([source](https://github.com/JanM321/esphome-lg-controller/discussions/42)).
 * LG MT09R NU1 indoor ceiling cassette with LG MU4R25 U21 outdoor unit ([source](https://github.com/JanM321/esphome-lg-controller/discussions/47)).
 * LG S09ET.NSK and LG S12ET.NSK indoor units ([source](https://github.com/JanM321/esphome-lg-controller/discussions/50) and [pictures](https://github.com/JanM321/esphome-lg-controller/discussions/51)).
+* LG ARNU12GSBL2 and LG ARNU09GSBL2 units ([source](https://github.com/JanM321/esphome-lg-controller/issues/53#issuecomment-2081033924))
 
-
+It's a wiki so feel free to add your unit to this list.
