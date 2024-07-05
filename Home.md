@@ -18,5 +18,6 @@ List of *success stories* from users:
 * LG MT09R NU1 indoor ceiling cassette with LG MU4R25 U21 outdoor unit ([source](https://github.com/JanM321/esphome-lg-controller/discussions/47)).
 * LG S09ET.NSK and LG S12ET.NSK indoor units ([source](https://github.com/JanM321/esphome-lg-controller/discussions/50) and [pictures](https://github.com/JanM321/esphome-lg-controller/discussions/51)).
 * LG ARNU12GSBL2 and LG ARNU09GSBL2 units ([source](https://github.com/JanM321/esphome-lg-controller/issues/53#issuecomment-2081033924))
+* LG Indoor unit B70AWYN9L6 Outdoor unit B70AWYU7L6 Controller PREMTA000 confirmed working. 
 
 It's a wiki so feel free to add your unit to this list.
