@@ -21,5 +21,6 @@ List of *success stories* from users:
 * LG Indoor unit B70AWYN9L6 Outdoor unit B70AWYU7L6 Controller PREMTA000 confirmed working. 
 * LG PM07SK.NSA Indoor Unit
 * LG LMU540HV Multi-F Max ODU, LMCN077HV & LMCN185HV Ceiling Cassettes confirmed working.
+* LG AMNW12GQA0 aka LQN120HV4 (Low-Wall Console Indoor Unit) and the 9kbtu siblings AMNW09GQA0 aka LQN090HV4 work very well. Only oddity: airflow up-down is reversed. Outdoor unit is A4UW30GFH0 aka LMU300HHV
 
 It's a wiki so feel free to add your unit to this list.
