@@ -25,5 +25,6 @@ List of *success stories* from users:
 * LG S18EQ (S18EQ.NSK and S18EQ.UL2) !without! WLAN / LGThinkQ  ([source](https://github.com/JanM321/esphome-lg-controller/discussions/69))
 * LG Art Cool Mirror AM12BP (indoor unit)
 * LVN241HV4 and PREMTB100 ([source](https://github.com/JanM321/esphome-lg-controller/discussions/86))
+* LG KSSAL091A (KNSAL091A indoor unit with KUSAL091A outdoor unit)
 
 It's a wiki so feel free to add your unit to this list.
