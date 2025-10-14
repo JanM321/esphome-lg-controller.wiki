@@ -1,1 +1,0 @@
-LG DC09RH NSJ indoor unti, unit connected to a multi-split outdoor unit. No exposed Input fields for fan speed installer setting 
