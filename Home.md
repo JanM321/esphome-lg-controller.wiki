@@ -26,5 +26,7 @@ List of *success stories* from users:
 * LG Art Cool Mirror AM12BP (indoor unit)
 * LVN241HV4 and PREMTB100 ([source](https://github.com/JanM321/esphome-lg-controller/discussions/86))
 * LG KSSAL091A (KNSAL091A indoor unit with KUSAL091A outdoor unit)
-* LG DC09RH NSJ indoor unti, unit connected to a multi-split outdoor unit. No exposed Input fields for fan speed installer setting
+* LG DC09RH NSJ indoor unit, unit connected to a multi-split outdoor unit. No exposed Input fields for fan speed installer setting
+
+
 It's a wiki so feel free to add your unit to this list.
