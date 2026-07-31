@@ -28,6 +28,6 @@ List of *success stories* from users:
 * LG KSSAL091A (KNSAL091A indoor unit with KUSAL091A outdoor unit)
 * LG DC09RH NSJ indoor unit, unit connected to a multi-split outdoor unit. No exposed Input fields for fan speed installer setting
 * LG PM05SP/AMNW05GSJB0 indoor unit(s) connected to a multi-split outdoor unit.
-* LG LMU187HV / Generic Indoor to Indoor Air Exchanger 
+* LG LMU187HV / Generic Indoor to Indoor Air Exchanger([source](https://github.com/JanM321/esphome-lg-controller/discussions/186))
 
-It's a wiki so feel free to add your unit to this list. ([source](https://github.com/JanM321/esphome-lg-controller/discussions/186))
+It's a wiki so feel free to add your unit to this list.
