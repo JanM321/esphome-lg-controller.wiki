@@ -13,7 +13,6 @@ List of *success stories* from users:
 * LG TC07GQR and LG PC12SQ units ([source](https://github.com/JanM321/esphome-lg-controller/issues/25#issuecomment-1911668782)).
 * LG B55AWYU3G5 indoor unit and LG ABUW55G7SB0 outdoor unit, 17.1 kW Ducted ([source](https://github.com/JanM321/esphome-lg-controller/issues/30)).
 * LG LMN079HVT and LG LSN090HSV5 indoor units with LG LMU361HHV outdoor unit ([source](https://github.com/JanM321/esphome-lg-controller/issues/36)).
-* LG DC18RQ.NSK Deluxe unit ([source](https://github.com/JanM321/esphome-lg-controller/issues/41#issuecomment-2009415493)).
 * LG S09EQ.NSJ indoor unit with LG S09EQ.UA3 outdoor unit ([source](https://github.com/JanM321/esphome-lg-controller/discussions/42)).
 * LG MT09R NU1 indoor ceiling cassette with LG MU4R25 U21 outdoor unit ([source](https://github.com/JanM321/esphome-lg-controller/discussions/47)).
 * LG S09ET.NSK and LG S12ET.NSK indoor units ([source](https://github.com/JanM321/esphome-lg-controller/discussions/50) and [pictures](https://github.com/JanM321/esphome-lg-controller/discussions/51)).
@@ -26,8 +25,18 @@ List of *success stories* from users:
 * LG Art Cool Mirror AM12BP (indoor unit)
 * LVN241HV4 and PREMTB100 ([source](https://github.com/JanM321/esphome-lg-controller/discussions/86))
 * LG KSSAL091A (KNSAL091A indoor unit with KUSAL091A outdoor unit)
-* LG DC09RH NSJ indoor unit, unit connected to a multi-split outdoor unit. No exposed Input fields for fan speed installer setting
 * LG PM05SP/AMNW05GSJB0 indoor unit(s) connected to a multi-split outdoor unit.
 * LG LMU187HV / Generic Indoor to Indoor Air Exchanger([source](https://github.com/JanM321/esphome-lg-controller/discussions/186))
+* LG DC18RQ.NSK Deluxe unit ([source](https://github.com/JanM321/esphome-lg-controller/issues/41#issuecomment-2009415493)).
+* LG DC09RH NSJ indoor unit, unit connected to a multi-split outdoor unit. No exposed Input fields for fan speed installer setting
+* LG DC**RK "Deluxe" indoor units <u>on iobroker using MQTT</u>
+
+# LG Naming Convention
+LG air conditioning splits have a naming convention for most indoor and outdoor units. It generally follows this:
+* The first two or three letters designate a commercial model (S for "Standard", DC for "Deluxe", LMU for "DUALCOOL" and so on)
+* The two or three numbers for cooling power in kW or BTU (09 means 0.9 kW, 18 means 1.8 kW, 090 for 9,000 BTU and so on)
+* The final two/three letters to designate a model variant
+
+Some other types of AC units or older ones might not follow this, but it is true for any reasonably modern AC unit that uses the supported LG wall controller
 
 It's a wiki so feel free to add your unit to this list.
