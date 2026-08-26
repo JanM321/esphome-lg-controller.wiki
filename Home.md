@@ -19,7 +19,7 @@ List of *success stories* from users:
 * LG ARNU12GSBL2 and LG ARNU09GSBL2 units ([source](https://github.com/JanM321/esphome-lg-controller/issues/53#issuecomment-2081033924))
 * LG Indoor unit B70AWYN9L6 Outdoor unit B70AWYU7L6 Controller PREMTA000 confirmed working. 
 * LG PM07SK.NSA Indoor Unit
-* LG LMU540HV Multi-F Max ODU, LMCN077HV, LMCN078HV & LMCN185HV Ceiling Cassettes confirmed working.
+* LG LMU540HV Multi-F Max ODU, LMCN077HV & LMCN185HV Ceiling Cassettes confirmed working.
 * LG AMNW12GQA0 aka LQN120HV4 (Low-Wall Console Indoor Unit) and the 9kbtu siblings AMNW09GQA0 aka LQN090HV4 work very well. Only oddity: airflow up-down is reversed. Outdoor unit is A4UW30GFH0 aka LMU300HHV ([source](https://github.com/JanM321/esphome-lg-controller/discussions/66))
 * LG S18EQ (S18EQ.NSK and S18EQ.UL2) !without! WLAN / LGThinkQ  ([source](https://github.com/JanM321/esphome-lg-controller/discussions/69))
 * LG Art Cool Mirror AM12BP (indoor unit)
@@ -30,6 +30,7 @@ List of *success stories* from users:
 * LG DC18RQ.NSK Deluxe unit ([source](https://github.com/JanM321/esphome-lg-controller/issues/41#issuecomment-2009415493)).
 * LG DC09RH NSJ indoor unit, unit connected to a multi-split outdoor unit. No exposed Input fields for fan speed installer setting
 * LG DC**RK "Deluxe" indoor units <u>on iobroker using MQTT</u>
+* LG LMCN078HV Ceiling Cassette confirmed working.
 
 # LG Naming Convention
 LG air conditioning splits have a naming convention for most indoor and outdoor units. It generally follows this:
