@@ -31,6 +31,7 @@ List of *success stories* from users:
 * LG DC09RH NSJ indoor unit, unit connected to a multi-split outdoor unit. No exposed Input fields for fan speed installer setting
 * LG DC**RK "Deluxe" indoor units <u>on iobroker using MQTT</u>
 * LG LMCN078HV Ceiling Cassette confirmed working.
+* LG PC12ST NSJ ([source](https://github.com/JanM321/esphome-lg-controller/discussions/196)).
 
 # LG Naming Convention
 LG air conditioning splits have a naming convention for most indoor and outdoor units. It generally follows this:
