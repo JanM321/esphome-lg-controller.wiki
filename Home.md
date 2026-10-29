@@ -32,6 +32,7 @@ List of *success stories* from users:
 * LG DC**RK "Deluxe" indoor units <u>on iobroker using MQTT</u>
 * LG LMCN078HV Ceiling Cassette confirmed working.
 * LG PC12ST NSJ ([source](https://github.com/JanM321/esphome-lg-controller/discussions/196)).
+* LG H12S1DA & H09S1DA indoor units (with MU2R17.U13 multi-split outdoor unit)
 
 # LG Naming Convention
 LG air conditioning splits have a naming convention for most indoor and outdoor units. It generally follows this:
